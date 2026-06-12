@@ -1,3 +1,7 @@
+import calendar
+import random
+import this
+import base64
 import math
 def sa(a, b, op):
     x = a - b

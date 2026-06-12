@@ -1,3 +1,4 @@
+import math
 def sa(a, b, op):
     x = a - b
     c = a + b
@@ -19,6 +20,13 @@ def md(a, b, op):
 def mod(a, b):
     c = a % b
     return c
+def lambertWFunction(w, b):
+    c = math.e * w
+    if c == b:
+        return "we^w = z"
+    else:
+        return "we^W != z"
+
 
 a = float(input("Enter first number: "))
 op = input("Enter operator: ")
